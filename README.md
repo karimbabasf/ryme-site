@@ -25,4 +25,4 @@ Look at it at 1440, 1000 and 390 wide, open each question, and scan the QR code.
 
 ## Ship it
 
-Push to `main`. Vercel deploys it.
+Push to `main` and it is live on rymewallet.com within a minute, whoever pushed it. This repo has to stay public for that: on a private one Vercel only deploys its owner's commits. Use a branch to try something first.
