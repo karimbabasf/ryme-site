@@ -71,7 +71,8 @@ footer a { transition: color .16s; }
 /* phone: screen art under the frame. --u is one px of the 448-wide mockup */
 .phone { position: relative; container-type: inline-size; aspect-ratio: 448 / 916; }
 .phone > img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.phone > img:last-child { filter: drop-shadow(0 3.6rem 4.4rem rgb(0 0 0 / .16)); }
+/* fills the screen right into the frame's corners, and casts the shadow from behind the body */
+.phone::before { content: ""; position: absolute; left: 4cqw; top: 3.2cqw; width: 92cqw; aspect-ratio: 412 / 890; border-radius: 17cqw; background: #fff; box-shadow: 0 3.6rem 8.8rem rgb(0 0 0 / .18); }
 
 /* hero */
 .hero { height: 88rem; }
