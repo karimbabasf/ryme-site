@@ -26,3 +26,7 @@ Look at it at 1440, 1000 and 390 wide, open each question, and scan the QR code.
 ## Ship it
 
 Push to `main` and it is live on rymewallet.com within a minute, whoever pushed it. This repo has to stay public for that: on a private one Vercel only deploys its owner's commits. Use a branch to try something first.
+
+## This repo is public
+
+Everything in it, and in its history, can be read by anybody. No keys, notes, contracts or personal addresses. GitHub refuses a push with a known kind of key in it, and `tools/check-public.sh` runs on every push. Run it yourself before you push. If something private gets in, deleting it is not enough: replace the key.

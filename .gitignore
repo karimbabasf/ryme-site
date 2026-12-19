@@ -1,3 +1,9 @@
 .vercel
 .DS_Store
 .env*
+*.pem
+*.key
+*.p8
+*.p12
+*.mobileprovision
+node_modules
