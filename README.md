@@ -1,0 +1,28 @@
+# ryme-site
+
+The landing page for Ryme Wallet, at https://rymewallet.com
+
+Static files, no build: `index.html`, `style.css`, `page.js`. The design is Arsenii's "Landing v4" in Figma, drawn at 1440 wide. Phone, tablet and very wide layouts are ours.
+
+- `img/`: exported from the Figma frame. The phone screens are `screen-*.svg` under `frame.webp` (iPhone mockup by Max Rudberg).
+- `fonts/`: Kripa and Geist, both OFL. Kripa is cut without digits on purpose, so figures fall through to Geist as in the design.
+- Coin prices come live from Hyperliquid. If that fails, the pills show names only.
+
+## Run it
+
+    python3 -m http.server 4477
+
+Then open http://localhost:4477.
+
+## Test it
+
+Look at it at 1440, 1000 and 390 wide, open each question, and scan the QR code.
+
+## When the app is on the App Store
+
+1. In `vercel.json`, point `/download` at the App Store link. The QR code goes through `/D`, which follows it.
+2. In `index.html`, make the `data-soon` button a link to `/download`, and drop its handler in `page.js`.
+
+## Ship it
+
+Push to `main`. Vercel deploys it.

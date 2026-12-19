@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" width="52" height="52" fill="none"><g transform="translate(-769 -1354)"><g>
+<g clip-path="url(#a3)">
+<path d="M795 1406C809.35 1406 821 1394.36 821 1380C821 1365.64 809.35 1354 795 1354C780.64 1354 769 1365.64 769 1380C769 1394.36 780.64 1406 795 1406Z" fill="black" />
+<g>
+<path d="M804.03 1374.23C803.87 1374.37 803.66 1374.46 803.45 1374.46H783.14C782.42 1374.46 782.05 1373.64 782.55 1373.15L785.89 1369.94C786.04 1369.79 786.25 1369.7 786.46 1369.7H806.85C807.58 1369.7 807.94 1370.53 807.43 1371.01L804.03 1374.23Z" fill="url(#a2)" />
+<path d="M804.03 1390.08C803.87 1390.22 803.66 1390.3 803.45 1390.3H783.14C782.42 1390.3 782.05 1389.48 782.55 1389L785.89 1385.78C786.04 1385.63 786.25 1385.55 786.46 1385.55H806.85C807.58 1385.55 807.94 1386.37 807.43 1386.85L804.03 1390.08Z" fill="url(#a1)" />
+<path d="M804.03 1377.85C803.87 1377.7 803.66 1377.63 803.45 1377.63H783.14C782.42 1377.63 782.05 1378.44 782.55 1378.92L785.89 1382.15C786.04 1382.29 786.25 1382.38 786.46 1382.38H806.85C807.58 1382.38 807.94 1381.55 807.43 1381.07L804.03 1377.85Z" fill="url(#a0)" />
+</g>
+</g>
+</g>
+</g><defs><linearGradient id="a1" x1="782.32" y1="1387" x2="808.12" y2="1386.15" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C44FE2" />
+<stop offset="1" stop-color="#73B0D0" />
+</linearGradient>
+<linearGradient id="a0" x1="783.78" y1="1380" x2="806.69" y2="1380" gradientUnits="userSpaceOnUse">
+<stop stop-color="#778CBF" />
+<stop offset="1" stop-color="#5DCDC9" />
+</linearGradient>
+<clipPath id="a3">
+<rect width="52" height="52" fill="white" transform="translate(769 1354)" />
+</clipPath>
+<linearGradient id="a2" x1="782.32" y1="1386.09" x2="808.28" y2="1385.06" gradientUnits="userSpaceOnUse">
+<stop stop-color="#599DB0" />
+<stop offset="1" stop-color="#47F8C3" />
+</linearGradient>
+</defs></svg>
