@@ -1,4 +1,4 @@
-/* Arsenii's "Landing v4", drawn at 1440. 1rem = 10px there and grows to 12.5px on wide screens. */
+/* Arsenii's "Landing v4", drawn at 1440 with 1rem = 10px and shown at 90% (Karim): 9px, growing to 11.25px on wide screens. Phones use the full 10px. */
 
 @font-face { font-family: Kripa; src: url(/fonts/kripa.woff2) format("woff2"); font-weight: 300 800; font-display: swap; }
 /* Kripa ships here without digits, so every figure falls through to Geist, as in the design. */
@@ -23,7 +23,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; }
-html { font-size: clamp(62.5%, .69444vw, 78.125%); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { font-size: clamp(56.25%, .625vw, 70.3125%); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { background: var(--bg); color: var(--ink); font: 400 1.7rem/2.6rem var(--text); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; overflow-x: clip; }
 img, svg { display: block; flex: none; }
 img { max-width: none; }
@@ -76,7 +76,7 @@ h2 { font-size: 6.4rem; line-height: 7.2rem; letter-spacing: -.035em; }
 
 /* hero */
 .hero { height: 88rem; }
-.hero .cubes { left: 71.5rem; top: 4.4rem; width: 83rem; height: auto; }
+.hero .cubes { left: calc(50% + 1.1rem); top: 4.4rem; width: 83rem; height: auto; }
 .hero .copy { position: relative; z-index: 1; padding: 15.6rem 0 0 7.2rem; width: max-content; }
 .new { display: inline-flex; align-items: center; gap: 1rem; height: 3.9rem; padding: 0 1.7rem 0 .8rem; border-radius: 2rem; background: #fff; font-size: 1.5rem; font-weight: 500; }
 .new b { background: var(--ink); color: #fff; font-size: 1.3rem; line-height: 2.5rem; padding-inline: .9rem; border-radius: 1.25rem; }
@@ -231,24 +231,24 @@ footer { display: grid; grid-template-columns: 1fr auto; width: min(128rem, 100%
 
 /* narrower desktops: the hero and the swap panel shrink as one drawing */
 @media (max-width: 1439px) {
-  .hero { height: auto; aspect-ratio: 1408 / 880; }
-  .hero .cubes { left: 50.8%; width: 59%; }
-  .hero .copy { padding: 11.1% 0 0 5.1%; }
-  h1 { font-size: 10.14vw; line-height: .98; }
-  .hero .sub { margin-top: 2.6vw; }
-  .hero .ctas { margin-top: 3.6vw; }
-  .stage { left: 61.1%; top: 12.3%; width: 31.8%; }
+  .hero { height: auto; aspect-ratio: 1408 / 792; }
+  .hero .cubes { left: 50.7%; width: 53%; }
+  .hero .copy { padding: 10% 0 0 4.6%; }
+  h1 { font-size: 9.125vw; line-height: .98; }
+  .hero .sub { margin-top: 2.3vw; }
+  .hero .ctas { margin-top: 3.2vw; }
+  .stage { left: 60%; top: 12.3%; width: 28.6%; }
   .stage .float { scale: .8; }
   .received { left: -50%; top: 48%; }
   .swapped { left: 50%; top: 68%; }
   .sol { left: -27%; top: 62%; }
   .btc { left: 98%; top: 34%; }
   .near { left: 100%; top: 8%; }
-  .pair { left: 49%; width: 50%; }
+  .pair { left: 49.1%; width: 45%; }
   .pair .phone { width: 54.6%; }
   .p-done { left: 45.4%; }
-  .swap .copy { margin-left: 5.6%; width: 42%; }
-  .swap h2 { font-size: 5.55vw; line-height: 1; }
+  .swap .copy { margin-left: 5.1%; width: 42%; }
+  .swap h2 { font-size: 5vw; line-height: 1; }
 }
 
 @media (max-width: 1199px) {
@@ -261,11 +261,12 @@ footer { display: grid; grid-template-columns: 1fr auto; width: min(128rem, 100%
   .list { flex-basis: 60rem; }
   .side { width: 32rem; }
   h2 { font-size: 5.2rem; line-height: 5.8rem; }
-  .get h2 { font-size: 8.6vw; line-height: 1.1; }
+  .get h2 { font-size: 7.7vw; line-height: 1.1; }
 }
 
 /* one column */
 @media (max-width: 899px) {
+  html { font-size: 62.5%; }
   .panel { width: calc(100% - 1.6rem); border-radius: 3.2rem; }
   .nav { height: 6.8rem; padding-inline: 2rem 1.6rem; }
   .nav nav { display: none; }

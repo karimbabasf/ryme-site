@@ -2,7 +2,7 @@
 
 The landing page for Ryme Wallet, at https://rymewallet.com
 
-Static files, no build: `index.html`, `style.css`, `page.js`. The design is Arsenii's "Landing v4" in Figma, drawn at 1440 wide. Phone, tablet and very wide layouts are ours.
+Static files, no build: `index.html`, `style.css`, `page.js`. The design is Arsenii's "Landing v4" in Figma, drawn at 1440 wide and shown at 90% on anything wider than a phone. Phone, tablet and very wide layouts are ours.
 
 - `img/`: exported from the Figma frame. The phone screens are `screen-*.svg` under `frame.webp` (iPhone mockup by Max Rudberg).
 - `fonts/`: Kripa and Geist, both OFL. Kripa is cut without digits on purpose, so figures fall through to Geist as in the design.
