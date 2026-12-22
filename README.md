@@ -2,7 +2,7 @@
 
 The landing page for Ryme Wallet, at https://rymewallet.com
 
-Static files, no build: `index.html`, `style.css`, `page.js`. The design is Arsenii's "Landing v4" in Figma, drawn at 1440 wide and shown at 90% on anything wider than a phone. Phone, tablet and very wide layouts are ours.
+Static files, no build: `index.html`, `terms.html`, `privacy.html`, `style.css`, `page.js`. The design is Arsenii's "Landing v4" in Figma, drawn at 1440 wide and shown at 90% on anything wider than a phone. Phone, tablet and very wide layouts are ours.
 
 - `img/`: exported from the Figma frame. The phone screens are `screen-*.svg` under `frame.webp` (iPhone 18 Pro, silver, drawn by James Jingyi: github.com/jamesjingyi/mockup-device-frames).
 - `fonts/`: Kripa and Geist, both OFL. Kripa is cut without digits on purpose, so figures fall through to Geist as in the design.
@@ -18,10 +18,13 @@ Then open http://localhost:4477.
 
 Look at it at 1440, 1000 and 390 wide, open each question, and scan the QR code.
 
-## When the app is on the App Store
+## Where the buttons go
 
-1. In `vercel.json`, point `/download` at the App Store link. The QR code goes through `/D`, which follows it.
-2. In `index.html`, make the `data-soon` button a link to `/download`, and drop its handler in `page.js`.
+Every button opens the Telegram bot, `t.me/rymewallet_bot`. The QR code goes through `/D` and `/download` in `vercel.json`, so it follows whatever `/download` points at. When the iPhone app is on the App Store, point `/download` there and add its button beside the Telegram one.
+
+## Keep it true
+
+The page, `terms.html` and `privacy.html` say what the app does today. When the fee, the coins, the platforms or what the server keeps change, change them here too. The app's own words are in its Settings, Terms.
 
 ## Ship it
 

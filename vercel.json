@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "redirects": [
-    { "source": "/download", "destination": "/#download", "permanent": false },
+    { "source": "/download", "destination": "https://t.me/rymewallet_bot?startapp", "permanent": false },
     { "source": "/D", "destination": "/download", "permanent": false }
   ],
   "headers": [

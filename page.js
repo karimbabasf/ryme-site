@@ -63,13 +63,3 @@ if (!calm && matchMedia('(hover: hover)').matches) {
     hero.style.setProperty('--my', ((e.clientY - box.top) / box.height - 0.5).toFixed(3))
   })
 }
-
-// No App Store link yet. When there is one, make this button a link and point /download at it in vercel.json.
-const soon = document.querySelector('[data-soon]')
-soon.addEventListener('click', () => {
-  const label = soon.querySelector('span')
-  const was = label.textContent
-  if (was === soon.dataset.soon) return
-  label.textContent = soon.dataset.soon
-  setTimeout(() => { label.textContent = was }, 2400)
-})
